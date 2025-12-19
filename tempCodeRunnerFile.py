@@ -1,1 +1,0 @@
- print(fruits[0])
