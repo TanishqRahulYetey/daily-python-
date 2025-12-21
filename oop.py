@@ -60,15 +60,32 @@
 # print(college2.info())       
 
 # constructor
-class college:
-    room_number = '101'
-    def __init__(self,name,roll_call):
-        self.name = name
-        self.roll_call = roll_call
+# class college:
+#     room_number = '101'
+#     def __init__(self,name,roll_call):
+#         self.name = name
+#         self.roll_call = roll_call
   
-s1 = college("a", 34)   
-s2 = college("b", 67)
+# s1 = college("a", 34)   
+# s2 = college("b", 67)
 
-print(s1.name, s1.roll_call)  
-print(s2.name, s2.roll_call)  
+# print(s1.name, s1.roll_call)  
+# print(s2.name, s2.roll_call)  
+
+# Inheritance & Super
+class Animal:
+    def __init__(self,name,breed):
+        self.name = name
+        self.breed = breed
+    def speak(self):
+        print("barking")
+    
+class Dog(Animal):
+    def speak(self):
+        super().speak()
+        print('woof')
+
+dog_2 = Dog('boy', 'bulldog')  
+dog_2.speak()
+
 
