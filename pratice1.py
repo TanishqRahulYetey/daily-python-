@@ -213,3 +213,42 @@
 #     print('num is positive')
 # else:
 #     print('number is zero')
+
+#pratice questions 
+'''''
+class student:
+    college = 'avc college'
+    def __init__(self,name,roll_no):
+        self.name = name
+        self.roll_no =  roll_no
+
+class i_d(student):
+     
+    def __init__ (self,name,roll_no,age,marks):
+        super().__init__(name,roll_no)
+        self.age = age
+        self.marks = marks
+
+a = i_d("Manoj",'32','43 age','54%')
+print(a.name,a.roll_no)
+print(a.age,a.marks)
+'''
+
+class Person:
+    def __init__(self, name):
+        self._name = name
+
+    @property
+    def name(self):  # Getter
+        return self._name
+
+    @name.setter
+    def name(self, new_name):  # Setter
+        self._name = new_name 
+
+p = Person("Alice")
+print(p.name)  # Alice (calls the getter)
+
+p.name = "Bob"  # Calls the setter
+print(p.name)  # Bob
+ 
